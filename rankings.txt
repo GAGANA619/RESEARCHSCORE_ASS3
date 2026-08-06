@@ -1,0 +1,4 @@
+1. Charlie - 56.0
+2. Alice - 49.0
+3. Bob - 43.4
+4. David - 37.5
